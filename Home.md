@@ -25,6 +25,9 @@ Bem vindo a wiki técnica do projeto da Localização Brasileira Oficial OCA
 ## Setup do Ambiente de desenvolvimente da localização Brasileira (l10n-brazil)
 * [Instalação do Odoo 12.0 com a Localização Brasileira - (wiki não finalizada)](Instalando-o-Odoo-12--com-a-Localização-Brasileira)
 
+## Testando odoo com docker
+* [Odoo com docker](odoo-docker)
+
 ## Ferramentas para Desenvolvedores
 * [bobtemplates](https://github.com/acsone/bobtemplates.odoo)
 * [maintainer-tools](https://github.com/OCA/maintainer-tools)
