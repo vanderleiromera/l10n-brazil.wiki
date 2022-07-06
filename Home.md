@@ -28,8 +28,6 @@ Bem vindo a wiki técnica do projeto da Localização Brasileira Oficial OCA
 ## Testando odoo com docker
 * [Odoo com docker](odoo-docker)
 
-## Test
-* [Odoo com docker](odoo-docker)
 
 ## Ferramentas para Desenvolvedores
 * [bobtemplates](https://github.com/acsone/bobtemplates.odoo)
