@@ -29,7 +29,7 @@ Bem vindo a wiki técnica do projeto da Localização Brasileira Oficial OCA
 * [Odoo com docker](odoo-docker)
 
 ## Test
-* [Odoo test]
+* [Odoo test](odoot)
 
 
 ## Ferramentas para Desenvolvedores
